@@ -1,0 +1,409 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Login Page Styles */
+.login-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 4rem 10vw;
+  background: #e3f0ff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(80, 120, 200, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #b3d1ff;
+  font-family: 'Poppins', 'Segoe UI', 'Roboto', Arial, sans-serif;
+  font-size: 1.35rem;
+}
+
+.login-title {
+  margin-bottom: 2.2rem;
+  color: #2563eb;
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'Poppins', 'Segoe UI', 'Roboto', Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form label {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.login-input {
+  padding: 1.1rem 1.3rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1.25rem;
+  outline: none;
+  transition: border 0.2s;
+}
+.login-input:focus {
+  border: 1.5px solid #61dafb;
+}
+
+.login-btn, .register-btn {
+  padding: 1.1rem 1.3rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.7rem;
+  transition: background 0.2s, color 0.2s;
+}
+.login-btn {
+  background: #61dafb;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.login-btn:hover {
+  background: #21a1f3;
+}
+.register-btn {
+  background: #eee;
+  color: #333;
+}
+.register-btn:hover {
+  background: #ddd;
+}
+
+/* Enhanced Grocery Page Styles */
+.grocery-container {
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  background: linear-gradient(135deg, #e0e7ff 0%, #fff 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(80, 80, 160, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1.5px solid #b3bcf5;
+}
+
+.grocery-title {
+  margin-bottom: 1.7rem;
+  color: #3b3b7a;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #e0e7ff;
+}
+
+.grocery-form {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.7rem;
+  justify-content: flex-start;
+}
+.grocery-input {
+  min-width: 0;
+  flex: 1 1 0;
+  padding: 0.8rem 1.1rem;
+  border: 1.5px solid #b3bcf5;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  outline: none;
+  background: #f5f7ff;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.grocery-input:focus {
+  border: 2px solid #6366f1;
+  box-shadow: 0 0 0 2px #c7d2fe;
+}
+
+.grocery-add-btn {
+  margin-top: 0;
+  align-self: stretch;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #6366f1 60%, #60a5fa 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.3rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #c7d2fe44;
+  transition: background 0.2s, transform 0.2s;
+}
+.grocery-add-btn:hover {
+  background: linear-gradient(90deg, #4338ca 60%, #2563eb 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+.grocery-list {
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.7rem 0;
+}
+
+.grocery-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.7rem;
+  background: #f5f7ff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #c7d2fe33;
+  font-size: 1.13rem;
+  transition: box-shadow 0.2s, background 0.2s;
+}
+.grocery-item:hover {
+  background: #e0e7ff;
+  box-shadow: 0 4px 16px #6366f122;
+}
+
+.item-name {
+  flex: 2;
+  color: #3730a3;
+  font-weight: 500;
+}
+.item-price {
+  flex: 1;
+  color: #2563eb;
+  text-align: right;
+  margin-right: 1.2rem;
+  font-weight: 600;
+}
+.grocery-delete-btn {
+  background: linear-gradient(90deg, #f87171 60%, #fbbf24 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #fca5a544;
+  transition: background 0.2s, transform 0.2s;
+}
+.grocery-delete-btn:hover {
+  background: linear-gradient(90deg, #ef4444 60%, #f59e42 100%);
+  transform: scale(1.07);
+}
+
+.grocery-total {
+  color: #3730a3;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: 1.2rem;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 4px #e0e7ff;
+}
+
+.item-qty {
+  flex: 1;
+  color: #6366f1;
+  font-weight: 600;
+  text-align: center;
+  margin-right: 0.7rem;
+}
+.grocery-plus-btn {
+  background: linear-gradient(90deg, #34d399 60%, #60a5fa 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 0.7rem;
+  box-shadow: 0 2px 8px #6ee7b744;
+  transition: background 0.2s, transform 0.2s;
+}
+.grocery-plus-btn:hover {
+  background: linear-gradient(90deg, #059669 60%, #2563eb 100%);
+  transform: scale(1.07);
+}
+
+/* NavBar Styles */
+.navbar {
+  width: 100%;
+  background: linear-gradient(90deg, #6366f1 60%, #60a5fa 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2.5rem;
+  box-shadow: 0 2px 12px #6366f122;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  user-select: none;
+}
+.navbar-links {
+  display: flex;
+  gap: 1.2rem;
+}
+.navbar-link {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.navbar-link:hover {
+  background: #fff;
+  color: #6366f1;
+}
+
+@media (max-width: 600px) {
+  .grocery-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .grocery-add-btn {
+    width: 100%;
+    margin-top: 0.5rem;
+    height: 2.5rem;
+  }
+}
+
+/* Sidebar Styles */
+.sidebar {
+  min-width: 180px;
+  background: #f5f7ff;
+  border-right: 1.5px solid #e0e7ff;
+  padding: 2.5rem 1.2rem 2.5rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+}
+.sidebar-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #6366f1;
+  margin-bottom: 1.2rem;
+  letter-spacing: 1px;
+}
+.sidebar-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #3730a3;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.7rem 0.5rem;
+  margin-bottom: 0.3rem;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.sidebar-btn.active, .sidebar-btn:hover {
+  background: #6366f1;
+  color: #fff;
+}
+
+.item-category {
+  background: #e0e7ff;
+  color: #6366f1;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem;
+  margin: 0 0.7rem;
+  display: inline-block;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    min-width: 120px;
+    padding: 1.2rem 0.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+.login-bg {
+  min-height: 100vh;
+  width: 100vw;
+  /* background: url('/BB-scaled.jpeg') no-repeat center center fixed; */
+  /* background-size: cover; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grocery-bg {
+  min-height: 100vh;
+  width: 100vw;
+  /* background: url('/Simply-Recipes-Grocery-Store-Tips-LEAD-OPTION-02-24855a8ff1d643f39dd108c184d7bea5.jpg') no-repeat center center fixed; */
+  /* background-size: cover; */
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
