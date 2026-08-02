@@ -18,8 +18,15 @@ exports.getPurchaseHistory = async (req, res) => {
 };
 
 exports.deleteItem = async (req, res) => {
-    await GroceryItem.findByIdAndDelete(req.params.id);
-    res.json({ message: "Item deleted" });
+    try {
+        const item = await GroceryItem.findOneAndDelete({ _id: req.params.id, userId: req.user.id });
+        if (!item) {
+            return res.status(404).json({ message: "Item not found" });
+        }
+        res.json({ message: "Item deleted" });
+    } catch (err) {
+        res.status(500).json({ message: "Error deleting item" });
+    }
 };
 
 exports.updateItem = async (req, res) => {

@@ -407,3 +407,9 @@
   align-items: flex-start;
   justify-content: center;
 }
+
+/* Visme embed styles on Login page */
+.login-container .visme_d {
+  width: 100%;
+  min-height: 100vh;
+}

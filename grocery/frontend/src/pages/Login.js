@@ -31,7 +31,7 @@ export default function Login() {
   };
 
   return (
-    <div className="login-bg" style={{ backgroundImage: "url('/BB-scaled.jpeg')", backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat' }}>
+    <div className="login-bg" >
       <div className="login-container">
         <h2 className="login-title">Login</h2>
         <div className="login-form">
@@ -54,6 +54,16 @@ export default function Login() {
           />
           <button className="login-btn" onClick={login}>Login</button>
           <button className="register-btn" onClick={register}>Register</button>
+        </div>
+        <div
+          className="visme_d"
+          data-title="Registration form"
+          data-url="g7ddqxx0-untitled-projects?fullPage=true"
+          data-domain="forms"
+          data-full-page="true"
+          data-min-height="100vh"
+          data-form-id="133190"
+        >
         </div>
       </div>
     </div>
